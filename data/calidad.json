@@ -76,14 +76,14 @@
   "totales_en_unidades_detectados_sin_indice": 406,
   "presentaciones_con_totales_en_unidades": 1381,
   "patrimonio_escala_no_verificada": 83407,
-  "empresas_con_balance": 683,
+  "empresas_con_balance": 684,
   "empresas_solo_con_ori": 2284,
   "planes_sin_mapeo": [],
   "mapeo_cuentas_con_descripcion_cambiante": 75,
   "balances_que_no_cuadran": 3,
   "identidad_resultado_antes_extraordinarias_tasa": 0.9992,
   "identidad_resultado_antes_extraordinarias_anios_bajo_95pct": [],
-  "control_cruzado_indice_smv_comparaciones": 210029,
+  "control_cruzado_indice_smv_comparaciones": 210323,
   "control_cruzado_indice_smv_discrepancias": 5,
   "mapeo_conceptos_con_cobertura_menor_90pct": []
 }

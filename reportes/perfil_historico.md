@@ -1,8 +1,8 @@
 # Perfil histórico de la base
 
-- Empresas: **2,967**
+- Empresas: **2,968**
 - Ejercicios: 2000 a 2026
-- Presentaciones de balance: 48,115
+- Presentaciones de balance: 48,176
 
 ## Presentaciones por año
 
@@ -36,7 +36,7 @@ Empresas con balance anual (A) y número de presentaciones trimestrales, por tip
 | 2023 | 87 | 280 | 331 | 1049 |
 | 2024 | 86 | 276 | 329 | 1028 |
 | 2025 | 77 | 274 | 330 | 1025 |
-| 2026 | 0 | 0 | 182 | 750 |
+| 2026 | 0 | 0 | 236 | 757 |
 
 
 ## Planes de cuentas por año (empresas con balance anual individual)
@@ -211,14 +211,14 @@ _Ninguna._
   "totales_en_unidades_detectados_sin_indice": 406,
   "presentaciones_con_totales_en_unidades": 1381,
   "patrimonio_escala_no_verificada": 83407,
-  "empresas_con_balance": 683,
+  "empresas_con_balance": 684,
   "empresas_solo_con_ori": 2284,
   "planes_sin_mapeo": [],
   "mapeo_cuentas_con_descripcion_cambiante": 75,
   "balances_que_no_cuadran": 3,
   "identidad_resultado_antes_extraordinarias_tasa": 0.9992,
   "identidad_resultado_antes_extraordinarias_anios_bajo_95pct": [],
-  "control_cruzado_indice_smv_comparaciones": 210029,
+  "control_cruzado_indice_smv_comparaciones": 210323,
   "control_cruzado_indice_smv_discrepancias": 5,
   "mapeo_conceptos_con_cobertura_menor_90pct": []
 }
